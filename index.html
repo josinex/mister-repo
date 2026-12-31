@@ -1453,7 +1453,7 @@ function SeccionChampions({game:a,onOpenTeam:n,boton,vacio}){
    className:"mt-2 rounded-2xl bg-[rgba(255,210,63,0.16)] px-3 py-2.5 text-sm font-bold",
    children:"Apercibidos en Champions (2 amarillas; a la tercera, sanción): "
     +apercibidos.join(", ")+"."}),
-  resumen?o.jsxs(o.Fragment,{children:[resumen.modo==="tabla"?tablaUI:o.jsxs(o.Fragment,{children:cuadro}),o.jsx("p",{className:"mt-3 text-xs font-bold text-[var(--dim)]",children:resumen.modo==="tabla"?"Clasificación de la fase liga tras tu partido. Pulsa Continuar cuando quieras seguir.":"Cuadro de la competición tras tu partido. Pulsa Continuar cuando quieras seguir."})]})
+  resumen?o.jsxs(o.Fragment,{children:[resumen.modo==="tabla"?tablaUI:o.jsxs(o.Fragment,{children:cuadro}),o.jsx("p",{className:"mt-3 text-xs font-bold text-[var(--dim)]",children:(resumen.modo==="tabla"?"Clasificación de la fase liga tras tu partido.":"Cuadro de la competición tras tu partido.")+(a.coop&&(a.coop.accionAnfitrion?.seq===a.coop.seq||a.coop.miAccion?.seq===a.coop.seq)?" Tu resultado se suma en cuanto tu compañero juegue el suyo y el turno se cierre; se actualiza aquí mismo.":" Pulsa Continuar cuando quieras seguir.")})]})
   :ver?o.jsxs(o.Fragment,{children:[tablaUI,...cuadro,
    o.jsx("p",{className:"mt-4 text-xs font-bold text-[var(--dim)]",
     children:"36 equipos · 8 partidos de fase liga (dos rivales de cada bombo, 4 en casa y 4 fuera, sin rivales del mismo país) · 1.º-8.º a octavos, 9.º-24.º a playoff ida/vuelta y 25.º+ eliminados sin bajar a la Europa League · sin gol visitante · final única en "
@@ -1788,7 +1788,7 @@ function SeccionEuropa({game:a,onOpenTeam:n,boton,vacio}){
    className:"mt-2 rounded-2xl bg-[rgba(255,210,63,0.16)] px-3 py-2.5 text-sm font-bold",
    children:"Apercibidos en Europa League (2 amarillas; a la tercera, sanción): "
     +apercibidos.join(", ")+"."}),
-  resumen?o.jsxs(o.Fragment,{children:[resumen.modo==="tabla"?tablaUI:o.jsxs(o.Fragment,{children:cuadro}),o.jsx("p",{className:"mt-3 text-xs font-bold text-[var(--dim)]",children:resumen.modo==="tabla"?"Clasificación de la fase liga tras tu partido. Pulsa Continuar cuando quieras seguir.":"Cuadro de la competición tras tu partido. Pulsa Continuar cuando quieras seguir."})]})
+  resumen?o.jsxs(o.Fragment,{children:[resumen.modo==="tabla"?tablaUI:o.jsxs(o.Fragment,{children:cuadro}),o.jsx("p",{className:"mt-3 text-xs font-bold text-[var(--dim)]",children:(resumen.modo==="tabla"?"Clasificación de la fase liga tras tu partido.":"Cuadro de la competición tras tu partido.")+(a.coop&&(a.coop.accionAnfitrion?.seq===a.coop.seq||a.coop.miAccion?.seq===a.coop.seq)?" Tu resultado se suma en cuanto tu compañero juegue el suyo y el turno se cierre; se actualiza aquí mismo.":" Pulsa Continuar cuando quieras seguir.")})]})
   :ver?o.jsxs(o.Fragment,{children:[tablaUI,...cuadro,
    o.jsx("p",{className:"mt-4 text-xs font-bold text-[var(--dim)]",
     children:"36 equipos · 8 partidos de fase liga (dos rivales de cada bombo, 4 en casa y 4 fuera, sin rivales del mismo país) · 1.º-8.º a octavos, 9.º-24.º a playoff ida/vuelta y 25.º+ eliminados sin bajar a la Conference · sin gol visitante · final única en "
@@ -2900,7 +2900,7 @@ function SeccionConference({game:a,onOpenTeam:n,boton,vacio}){
    className:"mt-2 rounded-2xl bg-[rgba(255,210,63,0.16)] px-3 py-2.5 text-sm font-bold",
    children:"Apercibidos en Conference League (2 amarillas; a la tercera, sanción): "
     +apercibidos.join(", ")+"."}),
-  resumen?o.jsxs(o.Fragment,{children:[resumen.modo==="tabla"?tablaUI:o.jsxs(o.Fragment,{children:cuadro}),o.jsx("p",{className:"mt-3 text-xs font-bold text-[var(--dim)]",children:resumen.modo==="tabla"?"Clasificación de la fase liga tras tu partido. Pulsa Continuar cuando quieras seguir.":"Cuadro de la competición tras tu partido. Pulsa Continuar cuando quieras seguir."})]})
+  resumen?o.jsxs(o.Fragment,{children:[resumen.modo==="tabla"?tablaUI:o.jsxs(o.Fragment,{children:cuadro}),o.jsx("p",{className:"mt-3 text-xs font-bold text-[var(--dim)]",children:(resumen.modo==="tabla"?"Clasificación de la fase liga tras tu partido.":"Cuadro de la competición tras tu partido.")+(a.coop&&(a.coop.accionAnfitrion?.seq===a.coop.seq||a.coop.miAccion?.seq===a.coop.seq)?" Tu resultado se suma en cuanto tu compañero juegue el suyo y el turno se cierre; se actualiza aquí mismo.":" Pulsa Continuar cuando quieras seguir.")})]})
   :ver?o.jsxs(o.Fragment,{children:[tablaUI,...cuadro,
    o.jsx("p",{className:"mt-4 text-xs font-bold text-[var(--dim)]",
     children:"36 equipos · 6 partidos de fase liga (un rival de cada uno de los 6 bombos, 3 en casa y 3 fuera, sin rivales del mismo país) · 1.º-8.º a octavos, 9.º-24.º a playoff ida/vuelta y 25.º+ eliminados · sin gol visitante · final única en "
