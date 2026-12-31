@@ -1,7 +1,7 @@
 {
   "name": "Míster — dirige tu equipo jornada a jornada",
   "short_name": "Míster",
-  "description": "Mánager de fútbol con España, Inglaterra, Italia, Alemania, Francia, Portugal y Países Bajos: 726 equipos dirigibles, partidos minuto a minuto, Champions League, Europa League y Conference League con plazas de campeón y coeficiente europeo, las copas de los 7 países y cooperativo online en directo con código de sala. Tus partidas se guardan en tu dispositivo.",
+  "description": "Mánager de fútbol con España, Inglaterra, Italia, Alemania, Francia, Portugal y Países Bajos: 726 equipos dirigibles, partidos minuto a minuto, Champions League, Europa League y Conference League con plazas de campeón y coeficiente europeo, las copas de los 7 países y cooperativo online en directo con código de sala. Comparador de jugadores lado a lado y mejor once por media efectiva. Tus partidas se guardan en tu dispositivo.",
   "lang": "es",
   "id": "/mister-repo/",
   "start_url": "/mister-repo/",
@@ -39,5 +39,6 @@
   "display_override": [
     "standalone",
     "minimal-ui"
-  ]
+  ],
+  "version": "v0.6.0"
 }
